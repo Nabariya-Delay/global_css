@@ -1,79 +1,211 @@
 /* Flexbox */
 .flex {
-  display: flex;
+    display: flex;
 }
 .center {
-  justify-content: center;
-  align-items: center;
+    justify-content: center;
+    align-items: center;
 }
 .jc {
-  justify-content: center;
+    justify-content: center;
 }
 .ai {
-  align-items: center;
+    align-items: center;
 }
 .between {
-  justify-content: space-between;
+    justify-content: space-between;
 }
 
 /* Grid */
 .grid {
-  display: grid;
+    display: grid;
 }
 .place {
-  place-items: center;
+    place-items: center;
 }
 .p-center {
-  display: grid;
-  place-items: center;
-}
-
-/* Gap */
-.g1 {
-  gap: 4px;
-}
-.g2 {
-  gap: 8px;
-}
-.g3 {
-  gap: 16px;
-}
-.g4 {
-  gap: 24px;
-}
-
-/* Padding */
-.p1 {
-  padding: 4px;
-}
-.p2 {
-  padding: 8px;
-}
-.p3 {
-  padding: 16px;
-}
-.p4 {
-  padding: 24px;
+    display: grid;
+    place-items: center;
 }
 
 /* Margin */
-.m1 {
-  margin: 4px;
+[data-m] {
+    margin: attr(data-m px);
 }
-.m2 {
-  margin: 8px;
+[data-mx] {
+    margin-inline: attr(data-mx px);
 }
-.m3 {
-  margin: 16px;
+[data-my] {
+    margin-block: attr(data-my px);
 }
-.m4 {
-  margin: 24px;
+[data-mt] {
+    margin-top: attr(data-mt px);
+}
+[data-mr] {
+    margin-right: attr(data-mr px);
+}
+[data-mb] {
+    margin-bottom: attr(data-mb px);
+}
+[data-ml] {
+    margin-left: attr(data-ml px);
 }
 
-/* サイズ */
-.full {
-  width: 100%;
+/* Padding */
+[data-p] {
+    padding: attr(data-p px);
 }
-.vh {
-  min-height: 100dvh;
+[data-px] {
+    padding-inline: attr(data-px px);
+}
+[data-py] {
+    padding-block: attr(data-py px);
+}
+[data-pt] {
+    padding-top: attr(data-pt px);
+}
+[data-pr] {
+    padding-right: attr(data-pr px);
+}
+[data-pb] {
+    padding-bottom: attr(data-pb px);
+}
+[data-pl] {
+    padding-left: attr(data-pl px);
+}
+
+/* Gap */
+[data-gap] {
+    gap: attr(data-gap px);
+}
+[data-gapx] {
+    column-gap: attr(data-gapx px);
+}
+[data-gapy] {
+    row-gap: attr(data-gapy px);
+}
+
+/* Size */
+[data-w] {
+    width: attr(data-w px);
+}
+[data-h] {
+    height: attr(data-h px);
+}
+[data-minw] {
+    min-width: attr(data-minw px);
+}
+[data-minh] {
+    min-height: attr(data-minh px);
+}
+[data-maxw] {
+    max-width: attr(data-maxw px);
+}
+[data-maxh] {
+    max-height: attr(data-maxh px);
+}
+
+/* Size (%) */
+[data-wp] {
+    width: attr(data-wp %);
+}
+[data-hp] {
+    height: attr(data-hp %);
+}
+
+/* Position */
+[data-top] {
+    top: attr(data-top px);
+}
+[data-right] {
+    right: attr(data-right px);
+}
+[data-bottom] {
+    bottom: attr(data-bottom px);
+}
+[data-left] {
+    left: attr(data-left px);
+}
+[data-inset] {
+    inset: attr(data-inset px);
+}
+[data-z] {
+    z-index: attr(data-z type(<integer>));
+}
+
+/* Typography */
+[data-fs] {
+    font-size: attr(data-fs px);
+}
+[data-fw] {
+    font-weight: attr(data-fw type(<number>));
+}
+[data-lh] {
+    line-height: attr(data-lh type(<number>));
+}
+[data-ls] {
+    letter-spacing: attr(data-ls px);
+}
+
+/* Border */
+[data-bw] {
+    border-width: attr(data-bw px);
+}
+[data-br] {
+    border-radius: attr(data-br px);
+}
+[data-brtl] {
+    border-top-left-radius: attr(data-brtl px);
+}
+[data-brtr] {
+    border-top-right-radius: attr(data-brtr px);
+}
+[data-brbl] {
+    border-bottom-left-radius: attr(data-brbl px);
+}
+[data-brbr] {
+    border-bottom-right-radius: attr(data-brbr px);
+}
+
+/* Flex */
+[data-grow] {
+    flex-grow: attr(data-grow type(<number>));
+}
+[data-shrink] {
+    flex-shrink: attr(data-shrink type(<number>));
+}
+[data-basis] {
+    flex-basis: attr(data-basis px);
+}
+[data-order] {
+    order: attr(data-order type(<integer>));
+}
+
+/* Grid */
+[data-cols] {
+    grid-template-columns: repeat(attr(data-cols type(<integer>)), minmax(0, 1fr));
+}
+
+[data-rows] {
+    grid-template-rows: repeat(attr(data-rows type(<integer>)), minmax(0, 1fr));
+}
+
+[data-colspan] {
+    grid-column: span attr(data-colspan type(<integer>));
+}
+[data-rowspan] {
+    grid-row: span attr(data-rowspan type(<integer>));
+}
+
+/* Transform */
+[data-rotate] {
+    rotate: attr(data-rotate deg);
+}
+[data-scale] {
+    scale: attr(data-scale type(<number>));
+}
+
+/* Appearance */
+[data-opacity] {
+    opacity: attr(data-opacity type(<number>));
 }
